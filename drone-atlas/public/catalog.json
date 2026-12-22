@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "notice": "Drone names and brands belong to their owners; models are shown for educational depiction. Each entry lists the licence of its 3D model.",
+  "drones": [
+    {
+      "id": "mavic2pro", "name": "DJI Mavic 2 Pro", "cat": "Consumer", "class": "hover", "span": 0.47, "v": 20, "rotors": 4,
+      "tagline": "Folding camera drone with a 1-inch Hasselblad sensor.",
+      "about": "A foldable four-rotor camera drone. Its three-axis gimbal keeps the camera level while the airframe tilts to move, and obstacle sensors on several sides let it hold position and avoid collisions. The arms fold in so it fits in a jacket pocket.",
+      "facts": [["Takeoff weight", "907 g"], ["Max speed (sport)", "72 km/h"], ["Max flight time", "≈31 min"], ["Camera", "1″ Hasselblad, 20 MP"]],
+      "model": "models/mavic2pro.glb", "thumb": "images/mavic2pro-render.png", "images": [["images/mavic2pro-render.png", "Render of the open model"]],
+      "licence": "Apache-2.0", "credit": "Cyberbotics Webots – projects/robots/dji/mavic", "source": "https://github.com/cyberbotics/webots/tree/master/projects/robots/dji/mavic/protos", "licenceUrl": "https://github.com/cyberbotics/webots/blob/master/LICENSE"
+    },
+    {
+      "id": "crazyflie", "name": "Bitcraze Crazyflie 2.x", "cat": "Research", "class": "hover", "span": 0.092, "v": 6, "rotors": 4,
+      "tagline": "A 27-gram open-source quadcopter that fits in your palm.",
+      "about": "The favourite platform for swarm and control research. Its firmware is open source and it can be programmed to fly indoors in formation. At this size a gust from a door can push it off course, so it flies slowly and close to the ground.",
+      "facts": [["Weight", "27 g"], ["Motor-to-motor", "92 mm"], ["Firmware", "Open source"], ["Typical use", "Swarms, control research, teaching"]],
+      "model": "models/crazyflie.glb", "thumb": "images/crazyflie-render.png", "images": [["images/crazyflie-render.png", "Render of the open model"]],
+      "licence": "MIT", "credit": "Bitcraze – crazyflie-simulation", "source": "https://github.com/bitcraze/crazyflie-simulation", "licenceUrl": "https://github.com/bitcraze/crazyflie-simulation/blob/main/LICENSE"
+    },
+    {
+      "id": "pelican", "name": "AscTec Pelican", "cat": "Research", "class": "hover", "span": 0.46, "v": 14, "rotors": 4,
+      "tagline": "Ascending Technologies' research quad, built to carry sensors.",
+      "about": "A carbon-frame quadcopter designed to carry computers, cameras and laser scanners for robotics research. Its open frame leaves room on top and below for payload.",
+      "facts": [["Layout", "Quadrotor, X frame"], ["Typical payload", "Onboard computer + sensors"], ["Simulator model", "ETH Zürich RotorS"]],
+      "model": "models/pelican.glb", "thumb": "images/pelican-render.png", "images": [["images/pelican-render.png", "Render of the open model"]],
+      "licence": "Apache-2.0", "credit": "ETH Zürich ASL – RotorS", "source": "https://github.com/ethz-asl/rotors_simulator", "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "hummingbird", "name": "AscTec Hummingbird", "cat": "Research", "class": "hover", "span": 0.38, "v": 13, "rotors": 4,
+      "tagline": "A light, agile research quad used in many flight-control papers.",
+      "about": "The smaller sibling of the Pelican. Its slim carbon arms make it fast to accelerate and easy to model, which is why it shows up so often in control and navigation research.",
+      "facts": [["Layout", "Quadrotor, X frame"], ["Material", "Carbon-fibre frame"], ["Simulator model", "ETH Zürich RotorS"]],
+      "model": "models/hummingbird.glb", "thumb": "images/hummingbird-render.png", "images": [["images/hummingbird-render.png", "Render of the open model"]],
+      "licence": "Apache-2.0", "credit": "ETH Zürich ASL – RotorS", "source": "https://github.com/ethz-asl/rotors_simulator", "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "firefly", "name": "AscTec Firefly", "cat": "Research", "class": "hover", "span": 0.47, "v": 12, "rotors": 6,
+      "tagline": "A six-rotor research drone that can survive a motor failure.",
+      "about": "With six rotors instead of four it keeps some control authority if one motor stops, which makes it a favourite for testing fault-tolerant flight control.",
+      "facts": [["Layout", "Hexacopter"], ["Redundancy", "Tolerates a rotor failure"], ["Simulator model", "ETH Zürich RotorS"]],
+      "model": "models/firefly.glb", "thumb": "images/firefly-render.png", "images": [["images/firefly-render.png", "Render of the open model"]],
+      "licence": "Apache-2.0", "credit": "ETH Zürich ASL – RotorS", "source": "https://github.com/ethz-asl/rotors_simulator", "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "neo", "name": "AscTec Neo", "cat": "Research", "class": "hover", "span": 0.63, "v": 12, "rotors": 6,
+      "tagline": "A heavier six-rotor platform for larger sensor payloads.",
+      "about": "A larger hexacopter in the AscTec family, with big props and folding legs, intended for heavier payloads than the Firefly.",
+      "facts": [["Layout", "Hexacopter"], ["Landing gear", "Folding legs"], ["Simulator model", "ETH Zürich RotorS"]],
+      "model": "models/neo.glb", "thumb": "images/neo-render.png", "images": [["images/neo-render.png", "Render of the open model"]],
+      "licence": "Apache-2.0", "credit": "ETH Zürich ASL – RotorS", "source": "https://github.com/ethz-asl/rotors_simulator", "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "iris", "name": "3DR Iris", "cat": "Prosumer", "class": "hover", "span": 0.52, "v": 15, "rotors": 4,
+      "tagline": "The quadcopter PX4 developers test their autopilot on.",
+      "about": "A hobbyist and developer quadcopter whose model ships with the PX4 simulator, so it is the default 'test drone' for autopilot code. Flying it in the sim is how many PX4 changes are checked before they reach hardware.",
+      "facts": [["Layout", "Quadrotor"], ["Autopilot", "PX4 / ArduPilot compatible"], ["Role", "PX4 default sim vehicle"]],
+      "model": "models/iris.glb", "thumb": "images/iris-render.png", "images": [["images/iris-render.png", "Render of the open model"]],
+      "licence": "BSD", "credit": "PX4 – PX4-SITL_gazebo-classic", "source": "https://github.com/PX4/PX4-SITL_gazebo-classic", "licenceUrl": "https://github.com/PX4/PX4-SITL_gazebo-classic"
+    },
+    {
+      "id": "typhoon", "name": "Yuneec Typhoon H480", "cat": "Prosumer", "class": "hover", "span": 0.74, "v": 14, "rotors": 6,
+      "tagline": "A hexacopter with retractable legs and a 360° gimbal.",
+      "about": "A six-rotor camera drone. The legs fold up in flight so the gimbal can rotate a full circle without anything in the shot, and the six rotors give it a safety margin if one fails.",
+      "facts": [["Layout", "Hexacopter"], ["Landing gear", "Retractable"], ["Simulator model", "PX4 Gazebo"]],
+      "model": "models/typhoon.glb", "thumb": "images/typhoon-render.png", "images": [["images/typhoon-render.png", "Render of the open model (gimbal not included in the source model)"]],
+      "licence": "BSD", "credit": "PX4 – PX4-SITL_gazebo-classic", "source": "https://github.com/PX4/PX4-SITL_gazebo-classic", "licenceUrl": "https://github.com/PX4/PX4-SITL_gazebo-classic"
+    },
+    {
+      "id": "vtol", "name": "PX4 Standard VTOL (quadplane)", "cat": "VTOL", "class": "hybrid", "span": 2.15, "v": 26, "rotors": 4,
+      "tagline": "Lifts off on four rotors, then cruises on a flying wing.",
+      "about": "A flying-wing airframe with four lift rotors and a pusher prop. It takes off and lands vertically like a multicopter, then transitions to wing-borne flight, which is far more efficient over distance. Press H in the city to switch between hover and plane mode.",
+      "facts": [["Layout", "Flying wing + 4 lift rotors + pusher"], ["Modes", "Hover and fixed-wing"], ["Simulator model", "PX4 Gazebo"]],
+      "model": "models/vtol.glb", "thumb": "images/vtol-render.png", "images": [["images/vtol-render.png", "Render of the open model"]],
+      "licence": "BSD", "credit": "PX4 – PX4-SITL_gazebo-classic", "source": "https://github.com/PX4/PX4-SITL_gazebo-classic", "licenceUrl": "https://github.com/PX4/PX4-SITL_gazebo-classic"
+    },
+    {
+      "id": "globalhawk", "name": "Northrop Grumman RQ-4 Global Hawk", "cat": "Military", "class": "plane", "span": 39.9, "v": 70,
+      "tagline": "A high-altitude, long-endurance reconnaissance jet.",
+      "about": "One of the largest unmanned aircraft in service. It cruises near the top of the atmosphere for a day or more, carrying radar and cameras. NASA also flies Global Hawks for atmospheric research.",
+      "facts": [["Wingspan", "39.9 m (130.9 ft)"], ["Length", "14.5 m"], ["Service ceiling", "≈18,300 m (60,000 ft)"], ["Endurance", "32+ hours"]],
+      "model": "models/globalhawk.glb", "thumb": "images/globalhawk-nasa.png", "images": [["images/globalhawk-nasa.png", "NASA 3D Resources preview"]],
+      "licence": "NASA – free to use, see NASA media guidelines", "credit": "NASA 3D Resources", "source": "https://github.com/nasa/NASA-3D-Resources", "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "ingenuity", "name": "NASA Ingenuity Mars Helicopter", "cat": "Space", "class": "hover", "span": 1.2, "v": 6, "rotors": 2, "rotorLayout": "coaxial",
+      "tagline": "The first aircraft to fly on another planet.",
+      "about": "Mars' atmosphere is about 1% as thick as Earth's, so Ingenuity uses two counter-rotating carbon-fibre rotors that spin far faster than a helicopter's would on Earth. It was meant to fly five times; it flew 72.",
+      "facts": [["Mass", "1.8 kg"], ["Rotor diameter", "1.2 m"], ["First flight", "19 April 2021"], ["Total flights", "72"]],
+      "model": "models/ingenuity.glb", "thumb": "images/ingenuity-nasa.png", "images": [["images/ingenuity-nasa.png", "NASA 3D Resources preview"]],
+      "licence": "NASA – free to use, see NASA media guidelines", "credit": "NASA/JPL-Caltech – 3D Resources", "source": "https://github.com/nasa/NASA-3D-Resources", "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    }
+  ]
+}

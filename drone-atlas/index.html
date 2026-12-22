@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Drone Atlas — real drones in 3D, flown over a city</title>
+  <meta name="description" content="Inspect real, open-licensed drone models in 3D, read what makes each one fly, then fly it through a 3D city." />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <div id="heroWord" aria-hidden="true">FLIGHT</div>
+  <header id="top" class="panel">
+    <strong class="brand">DRONE ATLAS</strong>
+    <nav class="tabs"><button id="tabLearn" class="on">Learn in 3D</button><button id="tabFly">Fly in city</button></nav>
+    <select id="citySel" aria-label="City"></select>
+    <select id="quality" aria-label="Quality"><option value="low">Low</option><option value="medium" selected>Medium</option><option value="high">High</option></select>
+  </header>
+  <aside id="list" class="panel">
+    <input id="q" type="search" placeholder="Search drones…" aria-label="Search drones" />
+    <div id="cats"></div>
+    <div id="cards"></div>
+  </aside>
+  <section id="info" class="panel"></section>
+  <div id="scale" class="chip"></div>
+  <div id="hud" class="panel"></div>
+  <div id="credit"></div>
+  <canvas id="map" width="160" height="160"></canvas>
+  <div id="toast"></div>
+  <div id="boot"><div id="bootMsg">Loading drone models…</div></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{"elements":[
+ {"type":"way","id":1,"tags":{"building":"house","building:levels":"2","roof:shape":"gabled"},"geometry":[{"lat":51.5000,"lon":-0.1200},{"lat":51.5000,"lon":-0.1198},{"lat":51.50012,"lon":-0.1198},{"lat":51.50012,"lon":-0.1200},{"lat":51.5000,"lon":-0.1200}]},
+ {"type":"way","id":2,"tags":{"building":"office","height":"42 m"},"geometry":[{"lat":51.5004,"lon":-0.1200},{"lat":51.5004,"lon":-0.1196},{"lat":51.5007,"lon":-0.1196},{"lat":51.5007,"lon":-0.1200},{"lat":51.5004,"lon":-0.1200}]},
+ {"type":"way","id":3,"tags":{"building":"yes"},"geometry":[{"lat":51.5010,"lon":-0.1200},{"lat":51.5010,"lon":-0.1198},{"lat":51.50112,"lon":-0.1198},{"lat":51.50112,"lon":-0.1200},{"lat":51.5010,"lon":-0.1200}]},
+ {"type":"way","id":4,"tags":{"highway":"residential","name":"Test St"},"geometry":[{"lat":51.4998,"lon":-0.1202},{"lat":51.5012,"lon":-0.1202}]},
+ {"type":"way","id":5,"tags":{"leisure":"park"},"geometry":[{"lat":51.5002,"lon":-0.1190},{"lat":51.5002,"lon":-0.1185},{"lat":51.5006,"lon":-0.1185},{"lat":51.5006,"lon":-0.1190},{"lat":51.5002,"lon":-0.1190}]},
+ {"type":"way","id":6,"tags":{"power":"minor_line"},"geometry":[{"lat":51.4999,"lon":-0.1204},{"lat":51.5003,"lon":-0.1204},{"lat":51.5008,"lon":-0.1204}]},
+ {"type":"node","id":7,"lat":51.5003,"lon":-0.1188,"tags":{"natural":"tree"}},
+ {"type":"node","id":8,"lat":51.5005,"lon":-0.1203,"tags":{"highway":"street_lamp"}}
+]}

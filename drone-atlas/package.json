@@ -1,0 +1,30 @@
+{
+  "name": "drone-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Learn real drones in 3D, then fly them through a 3D city. Open-source models, per-asset licences.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validate": "node tools/validate.mjs",
+    "attribution": "node tools/attribution.mjs",
+    "optimize": "node tools/optimize.mjs",
+    "ingest": "node tools/ingest.mjs",
+    "test": "node --test tests/flight.test.mjs tests/city.test.mjs",
+    "city:sample": "node tools/city/gen_sample.mjs",
+    "city:osm": "node tools/city/build_osm.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.1.0",
+    "@gltf-transform/extensions": "^4.1.0",
+    "@gltf-transform/functions": "^4.1.0",
+    "meshoptimizer": "^0.22.0",
+    "pngjs": "^7.0.0",
+    "vite": "^5.4.11"
+  }
+}
